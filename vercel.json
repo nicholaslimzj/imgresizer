@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/image.js": {
+      "memory": 1024,
+      "maxDuration": 30
+    }
+  },
+  "//regions": "IMPORTANT: deploy the function in the region CLOSEST TO YOUR R2 BUCKET. On a cache miss the function pulls the full source image from R2, so a far region adds hundreds of ms per miss. Set it in the Vercel dashboard (Project → Settings → Functions → Region) or add e.g. \"regions\": [\"sin1\"] here. Remove this //regions note once set."
+}
